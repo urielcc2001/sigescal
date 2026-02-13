@@ -24,6 +24,7 @@ class DatabaseSeeder extends Seeder
             OrgPositionsSeeder::class,
             OrgAssignmentsSeeder::class,
             StudentSeeder::class,
+            IttuxUserSeeder::class
         ]);
     }
 }
